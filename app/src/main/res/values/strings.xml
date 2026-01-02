@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeepGuard Lite</string>
+    <string name="analyze_video">Analyze Video</string>
+    <string name="analyze_audio">Analyze Audio</string>
+    <string name="view_reports">View Reports</string>
+    <string name="settings">Settings</string>
+    <string name="analyzing">Analyzing…</string>
+    <string name="authentic">Authentic</string>
+    <string name="manipulated">Manipulated</string>
+    <string name="watermark_verified">Watermark Verified – Genuine Media</string>
+    <string name="watermark_not_verified">No or Corrupted Watermark – Possible Manipulation</string>
+</resources>
